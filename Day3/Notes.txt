@@ -1,0 +1,4 @@
+Props(properties)
+-> Method to pass data from one component(parent) to another component(child).
+-> Data(props) received in child component is an object.
+-> Props are immutable.
