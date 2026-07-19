@@ -6,6 +6,7 @@ class App extends Component {
     return (
       <div>
         <IPLScoreboard />
+        <h2>Helloo</h2>
       </div>
     );
   }
